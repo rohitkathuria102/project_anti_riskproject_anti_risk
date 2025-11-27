@@ -1,0 +1,12 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+anti_risk
+build/
+bin/
+lib/
+
+# OS generated files
+.DS_Store
+Thumbs.db
